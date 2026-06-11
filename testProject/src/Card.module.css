@@ -1,0 +1,14 @@
+.btn{
+background-color: green;
+color: aqua;
+border-radius: 15px;
+padding:10px;
+margin:2px;
+cursor: pointer;
+border: none;
+}
+.text{
+color:blue;
+font-size: 15px;;
+font-style: italic;
+}
